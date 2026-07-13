@@ -1,0 +1,8 @@
+1. Utwórz repozytorium GitHub daily-bingo-v2.
+2. Wgraj wszystkie pliki z tej paczki.
+3. W Supabase uruchom supabase/schema_v2.sql.
+4. W Netlify zaimportuj repozytorium.
+5. Dodaj VITE_SUPABASE_URL i VITE_SUPABASE_ANON_KEY.
+6. Build command: npm run build
+7. Publish directory: dist
+8. Zarejestruj konto i nadaj admina według README.md.
